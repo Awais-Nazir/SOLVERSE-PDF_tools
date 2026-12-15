@@ -1,0 +1,23 @@
+Solverse PDF Tools
+Developed by Muhammad Awais Nazir
+
+The project license applies to Solverse code. Third-party components retain
+their own licenses and permissions.
+
+Qt, PySide6 and Shiboken6 6.12.1 are distributed as dynamically linked libraries
+under LGPL v3. Copyright The Qt Company Ltd. and other contributors.
+See LGPL-3.0.txt and GPL-3.0.txt. The DLLs in _internal may be replaced with
+compatible modified versions. Reverse engineering for debugging such
+modifications is permitted. Source and build information:
+https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/
+https://code.qt.io/cgit/pyside/pyside-setup.git/tag/?h=v6.12.1
+
+Python and lxml license notices are included in this directory.
+Pillow, pikepdf, PDFium and pypdfium2 notices are included in their respective
+.dist-info directories under _internal. Sources:
+https://github.com/python-pillow/Pillow
+https://github.com/pikepdf/pikepdf
+https://github.com/pypdfium2-team/pypdfium2
+https://pdfium.googlesource.com/pdfium/
+https://github.com/lxml/lxml
+https://github.com/python/cpython

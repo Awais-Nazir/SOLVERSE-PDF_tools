@@ -14,8 +14,8 @@ PDF Tools is a Windows utility that allows users to:
 
 The project is built using:
 - Python
-- Tkinter
-- PyPDF2
+- PySide6
+- pikepdf, PDFium and Pillow
 - PyInstaller
 - Inno Setup
 
@@ -81,6 +81,8 @@ Have an idea?
 - All ideas are welcome, even small ones.
 
 ## 🧪 Testing
+
+See [Build and test](docs/development.md).
 Before submitting a PR, please ensure:
 - The application runs without errors
 - PDF merge and split functions work correctly
@@ -88,7 +90,7 @@ Before submitting a PR, please ensure:
 - Installer still installs and uninstalls cleanly
 
 ## 📄 License
-By contributing, you agree that your contributions will be licensed under the MIT License.
+By contributing, you agree that your contributions will be licensed under the [project license](LICENSE).
 
 **🙌 Thank You**
 Thank you for taking the time to contribute!

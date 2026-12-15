@@ -1,9 +1,7 @@
-altgraph==0.17.5
-packaging==25.0
-pefile==2024.8.26
+PySide6-Essentials==6.12.1
+pikepdf==10.18.4
+pypdfium2==5.15.2
+Pillow==13.0.0
 pyinstaller==6.17.0
-pyinstaller-hooks-contrib==2025.11
-PyPDF2==3.0.1
+ziglang==0.13.0
 pywin32==311
-pywin32-ctypes==0.2.3
-setuptools==80.9.0

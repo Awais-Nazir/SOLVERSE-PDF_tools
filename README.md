@@ -1,39 +1,41 @@
 # Solverse PDF Tools
 
-A small Windows app for merging and splitting PDFs from the File Explorer right-click menu. It runs on your PC, needs no account or internet connection, and does not upload your files or send telemetry.
+Merge, split and organize PDFs from the Windows right-click menu. Everything runs on your PC. No account, internet connection or uploads needed.
 
-Website and download: [pdf-tools.awaisnazir.tech](https://pdf-tools.awaisnazir.tech)
-Latest release: v2.0.0 (about 35 MB installer)
+**[Download v3.0.0 for Windows](https://github.com/Awais-Nazir/SOLVERSE-PDF_tools/releases/download/v3.0.0/PDF_Tools_Setup_v3.0.0.exe)** · [Website](https://pdf-tools.awaisnazir.tech/) · [Release notes](https://github.com/Awais-Nazir/SOLVERSE-PDF_tools/releases/latest)
 
-## What it does
+![Solverse PDF Tools showing eight pages ready to organize](docs/organize.png)
 
-**Merge.** Select two to six PDFs in File Explorer, right-click and choose Merge PDFs. The files open in one window where you can drag rows into the order you want, or add more files up to the six-file limit. Click Merge PDFs and choose where to save the result.
+## What you can do
 
-**Split.** Right-click a single PDF, choose Split PDF and set how many pages each part should have.
-
-On Windows 11 the commands may be under "Show more options".
+- **Organize and merge** PDFs and photos. Drag pages into order, rotate or remove them.
+- **Extract pages** by selecting thumbnails or entering a range like `1, 3-5, 8`.
+- **Split PDF** into separate files by choosing the number of pages per file.
+- **Compress PDF** to a size limit you choose.
+- **Prepare for upload** by combining PDFs and photos into one file under a size limit.
+- **Export images** to save each page as a PNG.
 
 ## Install
 
-1. Download `PDF_Tools_Setup_v2.0.0.exe` from the [website](https://pdf-tools.awaisnazir.tech/download/) or the [latest release](https://github.com/Awais-Nazir/SOLVERSE-PDF_tools/releases/latest).
-2. Run the installer and follow the wizard. You don't need Python.
+1. Download and run `PDF_Tools_Setup_v3.0.0.exe` on Windows 10 or 11 (64-bit).
+2. Right-click a PDF and choose **Solverse PDF Tools**. On Windows 11, choose **Show more options** first.
 
-The installer isn't code signed yet, so Windows SmartScreen may show an "unrecognized app" warning. Each release lists a SHA256 checksum you can compare against before running it. There's a [step-by-step guide](https://pdf-tools.awaisnazir.tech/guides/windows-smartscreen-checksum/) for that.
+You can also open Solverse from Start and drop in your files. No Python or certificate installation is needed.
 
-## Limits
+The installer is unsigned. Windows may show a SmartScreen warning. [Verify the installer](https://pdf-tools.awaisnazir.tech/guides/windows-smartscreen-checksum/) against [SHA256SUMS.txt](https://github.com/Awais-Nazir/SOLVERSE-PDF_tools/releases/download/v3.0.0/SHA256SUMS.txt).
 
-- Merge takes two to six files at a time.
-- Password-protected PDFs aren't supported. Unlock them first.
-- Windows 10 or 11, 64-bit.
+## Before you save
+
+- Choose a new name. Your original files stay intact.
+- Use unlocked PDFs. Interactive forms and signed documents aren’t supported.
+- Some files won’t fit the size limit. The optional image-only copy loses text selection and links. Check readability before sharing.
 
 ## Uninstall
 
-Open Settings, then Apps, then Installed apps, find Solverse PDF Tools and choose Uninstall. This also removes the File Explorer menu entries.
+Open **Settings → Apps → Installed apps**, find Solverse PDF Tools and choose **Uninstall**.
 
-## Built with
+## Development and license
 
-Python, Tkinter, PyPDF2, PyInstaller and Inno Setup.
+Developed by Muhammad Awais Nazir. Free for personal, educational and other non-commercial use. Commercial use requires permission. See [LICENSE](LICENSE).
 
-## License
-
-The source is available under a custom non-commercial license. It's free for personal, educational and other non-commercial use. Commercial use needs permission from the author. See [LICENSE](LICENSE).
+[Build and test](docs/development.md) · [Contribute](CONTRIBUTING.md) · [Report an issue](https://github.com/Awais-Nazir/SOLVERSE-PDF_tools/issues)

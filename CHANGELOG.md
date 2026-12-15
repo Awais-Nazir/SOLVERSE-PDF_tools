@@ -1,5 +1,14 @@
 # Changelog
 
+## v3.0.0
+
+- Right-click a PDF and choose **Solverse PDF Tools**. All six tools are now in one menu.
+- Merge more than six PDFs and add photos to the same file.
+- Drag pages into order, rotate them or remove the ones you don’t need.
+- Pick the pages you want to save or split a PDF into smaller files.
+- Set a file size limit before uploading a PDF.
+- Save PDF pages as PNG images.
+
 ## v2.0.0
 
 - Fixed [issue #2](https://github.com/Awais-Nazir/SOLVERSE-PDF_tools/issues/2): selecting two to six PDFs in File Explorer and choosing **Merge PDFs** opens one window containing the entire selection.
