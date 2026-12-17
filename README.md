@@ -2,9 +2,13 @@
 
 Merge, split and organize PDFs from the Windows right-click menu. Everything runs on your PC. No account, internet connection or uploads needed.
 
-**[Download v3.0.0 for Windows](https://github.com/Awais-Nazir/SOLVERSE-PDF_tools/releases/download/v3.0.0/PDF_Tools_Setup_v3.0.0.exe)** · [Website](https://pdf-tools.awaisnazir.tech/) · [Release notes](https://github.com/Awais-Nazir/SOLVERSE-PDF_tools/releases/latest)
+**[Download v3.0.0 for Windows](https://github.com/Awais-Nazir/SOLVERSE-PDF_tools/releases/download/v3.0.0/PDF_Tools_Setup_v3.0.0.exe)** · [Website](https://solverse.saswares.com/) · [Release notes](https://github.com/Awais-Nazir/SOLVERSE-PDF_tools/releases/latest)
 
 ![Solverse PDF Tools showing eight pages ready to organize](docs/organize.png)
+
+## Free browser tools
+
+[Merge PDFs](https://solverse.saswares.com/merge-pdf/), [compress a scan](https://solverse.saswares.com/compress-pdf/) or [check an upload limit](https://solverse.saswares.com/pdf-size-checker/) without sending documents to a server. [Browse all eight tools](https://solverse.saswares.com/tools/). For offline editing, install the Windows app.
 
 ## What you can do
 
@@ -22,7 +26,7 @@ Merge, split and organize PDFs from the Windows right-click menu. Everything run
 
 You can also open Solverse from Start and drop in your files. No Python or certificate installation is needed.
 
-The installer is unsigned. Windows may show a SmartScreen warning. [Verify the installer](https://pdf-tools.awaisnazir.tech/guides/windows-smartscreen-checksum/) against [SHA256SUMS.txt](https://github.com/Awais-Nazir/SOLVERSE-PDF_tools/releases/download/v3.0.0/SHA256SUMS.txt).
+The installer is unsigned. Windows may show a SmartScreen warning. [Verify the installer](https://solverse.saswares.com/guides/windows-smartscreen-checksum/) against [SHA256SUMS.txt](https://github.com/Awais-Nazir/SOLVERSE-PDF_tools/releases/download/v3.0.0/SHA256SUMS.txt).
 
 ## Before you save
 
